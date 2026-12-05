@@ -1,22 +1,24 @@
 # HOI4 Newspaper Event UI
 
-Mod antarmuka (*interface*) untuk **Hearts of Iron IV** yang mengganti tampilan *news event* (koran) dan jendela laporan event bawaan game menggunakan aset koran dari mod **Kalterkrieg**.
+A standalone interface mod for **Hearts of Iron IV** that replaces the default news event (newspaper) and report event windows with the newspaper UI assets from **Kalterkrieg**.
 
-## Isi Mod
-- `interface/eventwindow.gui` — Tata letak jendela event (`EventWindow`, `EventWindow_News`, dll).
-- `interface/eventwindow.gfx` — Definisi *sprite* yang sudah dibersihkan dari dependensi mekanik khusus Kalterkrieg (`war_escalation_level`).
-- `gfx/interface/` — Tekstur kertas koran, tombol opsi, dan bingkai laporan event (`.png`).
+[preview.jpg]
 
-## Cara Memasang
-1. Unduh atau *clone* repositori ini.
-2. Salin isi folder mod ke direktori mod HOI4:
-   `Documents/Paradox Interactive/Hearts of Iron IV/mod/<nama_folder_mod>/`
-3. Pastikan file `.mod` di luar folder mengarah ke direktori tersebut dengan `supported_version` yang sesuai dengan versi game yang terpasang.
-4. Aktifkan mod pada Playset di **HOI4 Launcher**, lalu jalankan game.
+## What's Included
+- `interface/eventwindow.gui` — Event window layouts (`EventWindow`, `EventWindow_News`, etc.).
+- `interface/eventwindow.gfx` — Sprite definitions cleaned of Kalterkrieg-specific mechanics (`war_escalation_level`).
+- `gfx/interface/` — Newspaper textures, option buttons, and event report frames (`.png`).
 
-## Catatan
-- Mod ini mengubah `eventwindow.gui` dan `eventwindow.gfx`, sehingga berpotensi bentrok jika dipakai bersamaan dengan mod lain yang juga memodifikasi tampilan jendela event.
-- Font dan file `.dds` pendukung lainnya tetap menggunakan aset bawaan (vanilla) HOI4.
+## Installation
+1. Download or clone this repository.
+2. Copy the mod contents into your HOI4 mod directory:
+   `Documents/Paradox Interactive/Hearts of Iron IV/mod/<mod_folder_name>/`
+3. Make sure your `.mod` file points to the folder and has `supported_version` set to your current game version.
+4. Enable the mod in your active Playset in the **HOI4 Launcher** and launch the game.
 
-## Kredit
-Aset grafis dan tata letak GUI koran berasal dari mod **[Kalterkrieg](https://steamcommunity.com/sharedfiles/filedetails/?id=3265127149)**. Repositori ini hanya mengadaptasi bagian jendela event agar bisa berjalan mandiri (*standalone*).
+## Notes
+- This mod overrides `eventwindow.gui` and `eventwindow.gfx`, so it is not compatible with other mods that modify the same event window files.
+- Fonts and remaining `.dds` UI elements use vanilla HOI4 assets.
+
+## Credits
+Newspaper graphics and event window GUI layout are from **[Kalterkrieg](https://steamcommunity.com/sharedfiles/filedetails/?id=3265127149)**. This repository only extracts and adapts the event window UI for standalone use.
