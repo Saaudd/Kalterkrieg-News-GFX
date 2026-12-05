@@ -2,7 +2,7 @@
 
 A standalone interface mod for **Hearts of Iron IV** that replaces the default news event (newspaper) and report event windows with the newspaper UI assets from **Kalterkrieg**.
 
-[preview.jpg]
+[Thumbnail.jpg]
 
 ## What's Included
 - `interface/eventwindow.gui` — Event window layouts (`EventWindow`, `EventWindow_News`, etc.).
